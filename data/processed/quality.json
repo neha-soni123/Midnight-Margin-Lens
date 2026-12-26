@@ -1,0 +1,16 @@
+{
+ "Original rows": 340249,
+ "UTC timestamps converted to IST": 102224,
+ "City values corrected": 102359,
+ "Duplicate rows removed": 3702,
+ "Test rows removed": 900,
+ "Cancelled rows removed": 8661,
+ "Refund rows netted into orders": 10005,
+ "Refunds without a delivered order": 0,
+ "Discount above GMV (kept, flagged)": 0,
+ "Missing delivery minutes (delivered)": 0,
+ "Final delivered orders": 316981,
+ "Store-nights": 896,
+ "Zero-order store-nights": 0,
+ "Night orders at non-night stores": 0
+}
