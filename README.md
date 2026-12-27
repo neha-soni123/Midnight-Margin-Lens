@@ -1,5 +1,8 @@
 # Midnight Margin Lens: Zippto late-night profitability
-Are 00:00–04:00 IST orders profitable? **No, not after night store cost (-₹21.52 per order).**
+
+Are Zippto's midnight-to-4 AM grocery deliveries profitable? SQL, unit economics, A/B test analysis and a Streamlit dashboard in Python.
+
+Our analysis: Are 00:00–04:00 IST orders profitable? **No, not after night store cost (-₹21.52 per order).**
 
     pip install -r requirements.txt
     python src/pipeline.py
